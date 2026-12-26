@@ -1480,11 +1480,15 @@
     {
       "date": "2026-12-25",
       "level": 2
+    },
+    {
+      "date": "2026-12-26",
+      "level": 0
     }
   ],
   "stats": {
     "total_contributions": 164,
-    "current_streak": 2,
+    "current_streak": 0,
     "longest_streak": 64,
     "best_day": "2026-05-13",
     "monthly_totals": {
@@ -1502,6 +1506,6 @@
       "2026-11": 6,
       "2026-12": 7
     },
-    "generated_at": "2026-12-25T13:46:10.807237+00:00"
+    "generated_at": "2026-12-26T13:01:33.318143+00:00"
   }
 }
